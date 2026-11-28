@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-28",
+  "title": "Top 3 from Hacker News - November 28, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "hnLink": "https://news.ycombinator.com/item?id=50643158",
+      "points": 469,
+      "summary": "Historian Mark Humphries reports that OpenAI's GPT-6.2 Astra identified the creator of an anonymous 1808 sketchbook at Yale's Beinecke Library in just 22 minutes, naming Louis-Guy-Charles-Guillaume de Rohan-Chabot, vicomte de Chabot. The model pointed to Chabot's previously unknown travel journal, microfilmed in the Lafayette papers at Cleveland State University, whose itinerary and handwriting match the sketchbook, including an entry reading \"I took a sketch\" at Fort St. Joseph. The journal is a significant new primary source for Canadian and fur trade history, and the author argues frontier models are now capable of genuine autonomous historical research."
+    },
+    {
+      "rank": 2,
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "hnLink": "https://news.ycombinator.com/item?id=50672565",
+      "points": 464,
+      "summary": "Google Research describes DeepCrossAttention (DCA), an architecture that replaces standard residual connections with dynamic, learned routing that lets each layer selectively combine features from the history of preceding layers, addressing information dilution in deep transformers. On language modeling benchmarks like C4 and LM1B, DCA matched standard transformers in up to five times fewer training steps, and reached a given perplexity with 29% less depth. The module adds under 0.2% extra parameters and can be retrofitted onto already-trained transformers."
+    },
+    {
+      "rank": 3,
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "hnLink": "https://news.ycombinator.com/item?id=50674218",
+      "points": 419,
+      "summary": "Unkernel, built by Pooya Parsa (pi0), runs a real Linux kernel compiled to WebAssembly, booting unmodified aarch64 user space like Debian 13 directly in a browser tab, with a demo booting in under five seconds on four CPUs. The site offers a live interactive system with multiple distros, a persistent browser-stored data disk, guest networking via the Wisp protocol, and guest GPU graphics through WebGL2. Settings cover machine, storage, network, display, and session suspend/resume, with the source available on GitHub."
+    }
+  ]
+}
