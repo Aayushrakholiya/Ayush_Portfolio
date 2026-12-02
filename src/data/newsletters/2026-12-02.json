@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "title": "Top 3 from Hacker News - December 2, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "hnLink": "https://news.ycombinator.com/item?id=50718402",
+      "points": 1569,
+      "summary": "Amazon's Frontier Model Research group introduced Ergo, an open-weights agentic reasoning model aimed at enterprise software development and agent workflows, released December 1, 2026. The company says it ranks first among U.S. open-weights models on all seven coding benchmarks it reports and among the fastest and cheapest models in its class, scoring 74.2 on DeepSWE and 70.0 on AutomationBench-AA."
+    },
+    {
+      "rank": 2,
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "hnLink": "https://news.ycombinator.com/item?id=50698717",
+      "points": 578,
+      "summary": "Advent of Code 2026 is underway, Eric Wastl's annual series of small programming puzzles that unlock one per day from December 1st through the 25th. The event is free to play and popular with teams, who often use it for casual internal leaderboards and language practice."
+    },
+    {
+      "rank": 3,
+      "title": "TinyGo 0.45.0",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "hnLink": "https://news.ycombinator.com/item?id=50724771",
+      "points": 213,
+      "summary": "TinyGo 0.45.0 is the project's biggest release yet with over 560 commits, and now requires Go 1.26 or newer. Highlights include much more complete reflect support (StructOf, FuncOf, MakeFunc, channels), faster builds with better escape analysis, runtime additions like Pinner and posix_spawn-based process control on Linux, and new ESP32-P4 board support plus Wi-Fi, PWM and SPI for the ESP32-C6."
+    }
+  ]
+}
