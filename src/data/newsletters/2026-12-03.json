@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-03",
+  "title": "Top 3 from Hacker News - December 3, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "hnLink": "https://news.ycombinator.com/item?id=50730738",
+      "points": 2414,
+      "summary": "The NSA is telling owners, operators, and vendors of National Security Systems to immediately accelerate their move to post-quantum cryptography. The agency says frontier tech companies have responsibly disclosed recent discoveries that impact the security of some cryptographic systems in use, and that adversaries are already collecting encrypted traffic to decrypt later. It warns that delaying modernization exposes sensitive information, raises costs, and could leave firmware and hardware roots of trust with unfixable vulnerabilities."
+    },
+    {
+      "rank": 2,
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "hnLink": "https://news.ycombinator.com/item?id=50742477",
+      "points": 285,
+      "summary": "Airwars and the AI Now Institute launched a visual investigative project on how AI is changing warfare. It argues that military AI is not a single program but overlapping machine-learning systems, and documents how militaries are offloading life-and-death decisions to flawed technologies."
+    },
+    {
+      "rank": 3,
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "hnLink": "https://news.ycombinator.com/item?id=50736464",
+      "points": 877,
+      "summary": "WireGuard creator Jason Donenfeld responded to recent AI-driven cryptanalytic advances with immediate mitigation advice and a roadmap. He points users to WireGuard's 256-bit pre-shared key option or post-quantum key exchanges layered into the pre-shared key slot, both available today. He also confirms he has begun work on a WireGuard v2 protocol, though he notes it is challenging to design something as elegant as the current version with today's post-quantum primitives."
+    }
+  ]
+}
