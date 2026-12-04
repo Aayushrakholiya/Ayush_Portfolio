@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "title": "Top 3 from Hacker News - December 4, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "hnLink": "https://news.ycombinator.com/item?id=50756729",
+      "points": 323,
+      "summary": "Chrome's security team announced that as of March 15, 2027, it intends to stop trusting Certification Authority keys using ECDSA P-256 (secp256r1), so sites chaining to a P-256 CA will need new certificates to stay trusted. The post also urges operators to adopt hybrid ML-KEM key agreement and points to Merkle Tree Certificates as the path to full post-quantum authentication on the web, with support and interop testing expected early next year."
+    },
+    {
+      "rank": 2,
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "hnLink": "https://news.ycombinator.com/item?id=50758376",
+      "points": 169,
+      "summary": "Hanno Böck recounts how his badkeys tool nearly caught the recently disclosed eMudhra incident, in which a certificate authority's ECDSA issuing keys had trivially small private values, including one that was literally 4. A November 2025 bug report proposed scanning for small elliptic-curve private keys, and Google's paranoid_crypto tool, which includes such a check, is what ultimately found the weak certificates after a researcher pointed to it."
+    },
+    {
+      "rank": 3,
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "hnLink": "https://news.ycombinator.com/item?id=50758542",
+      "points": 99,
+      "summary": "In an ongoing series on building DbgOS from scratch in Rust, the author explains designing the whole OS around the actor model, where every unit of concurrency is an isolated actor that communicates only by messages and shares no writable state. The enforced rules (no blocking, no preemption, no re-entrancy, no shared writable memory) eliminate entire classes of concurrency bugs and enable hot-swapping any module without losing state."
+    }
+  ]
+}
