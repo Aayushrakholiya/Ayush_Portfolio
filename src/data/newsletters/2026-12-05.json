@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-05",
+  "title": "Top 3 from Hacker News - December 5, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "hnLink": "https://news.ycombinator.com/item?id=50772169",
+      "points": 275,
+      "summary": "A deep dive into Doomers AI, a marketing agency that stages seemingly \"organic\" viral AI product launches on X for $100,000 to $200,000 per launch. The author traces how four big AI launches this year were actually paid client work, seeded to 80-100 creator accounts in the first hour, with published rates of $250 to $10,000+ per post depending on follower count. The upshot: buying your way to the top of everyone's feed isn't a conspiracy, it's just an invoice."
+    },
+    {
+      "rank": 2,
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "hnLink": "https://news.ycombinator.com/item?id=50770970",
+      "points": 369,
+      "summary": "Google's Play Integrity API, which replaced SafetyNet Attestation in 2025, lets apps require devices certified by Google, effectively shutting out custom Android ROMs like GrapheneOS and LineageOS. Documented fallout includes Volkswagen's app refusing to let owners control their cars from custom ROMs, and the EU's Digital Identity Wallet and age-verification app excluding non-Google-approved devices. Google frames the API as an anti-fraud measure, while GrapheneOS argues the exclusion is business-driven."
+    },
+    {
+      "rank": 3,
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "hnLink": "https://news.ycombinator.com/item?id=50771319",
+      "points": 158,
+      "summary": "California's AB 1609 was chaptered into law in September 2026 after passing both chambers. It bars large private businesses from claiming their customer-service chatbots are human, requires disclosure when a chatbot could be mistaken for a person, and obliges companies to make a good-faith effort to connect customers to a human agent within 15 minutes during business hours. Violations carry penalties of up to $5,000 initially and $10,000 for each subsequent violation, enforced by public prosecutors."
+    }
+  ]
+}
