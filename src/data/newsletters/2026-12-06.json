@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "title": "Top 3 from Hacker News - December 6, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "hnLink": "https://news.ycombinator.com/item?id=50781297",
+      "points": 246,
+      "summary": "OpenSSH has merged support for composite ML-DSA 87 / ECDSA p384 signatures based on the draft-ietf-sshm-composite-sigs-01 specification, exposed as the \"ssh-mldsa87-p384\" key type with a matching certificate type. The change spans 19 files and pairs a post-quantum signature with a classical ECDSA one, though it is not yet enabled by default."
+    },
+    {
+      "rank": 2,
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "hnLink": "https://news.ycombinator.com/item?id=50781892",
+      "points": 152,
+      "summary": "Intel's November 2026 specification updates document a Hyper-Threading erratum affecting Alder Lake, Raptor Lake, Meteor Lake, and select Core Ultra 200U processors, where one logical thread can delay execution of another thread on the same physical core. The erratum is marked \"No Fix\" at the silicon level, with BIOS or firmware mitigations from board makers suggested as a possible path; Intel has not disclosed which instructions trigger it or its real-world performance impact."
+    },
+    {
+      "rank": 3,
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "hnLink": "https://news.ycombinator.com/item?id=50780836",
+      "points": 280,
+      "summary": "Microsoft AI released MAI Transcribe 2.5, claiming a 23% relative word error rate reduction over MAI Transcribe 2, support for 65 languages and up to 10,000 keyword biasing terms, and a 66% cut in word diarization error rate on complex meetings. The model transcribes an hour of audio in under six seconds at $0.10 per hour and tops the FLEURS and David AI speech recognition leaderboards."
+    }
+  ]
+}
