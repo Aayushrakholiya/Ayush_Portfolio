@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-08",
+  "title": "Top 3 from Hacker News - December 8, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "hnLink": "https://news.ycombinator.com/item?id=50800677",
+      "points": 662,
+      "summary": "A new disclosure of CVE-2026-143532 details a flaw in the Linux kernel TCP implementation that lets unprivileged users, processes, or sandboxed apps hijack ports in use by other users and capture their traffic. The bug was introduced in kernel 4.11 back in 2017 by a performance optimization that skipped conflict checks, and affects all unpatched kernels regardless of configuration. A fix that keeps the optimization is available on all supported stable releases."
+    },
+    {
+      "rank": 2,
+      "title": "HashiCorp Has Been Breached",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "hnLink": "https://news.ycombinator.com/item?id=50807594",
+      "points": 25,
+      "summary": "HashiCorp disclosed potentially malicious activity identified on December 5, 2026 involving its continuous integration systems, and is investigating possible unauthorized access to credentials used in its software build, signing, and distribution processes. The company says it has not found evidence that published community or enterprise releases were compromised, but is restricting new software releases as a precaution while it rotates credentials. Customers are advised to review activity logs and pin Terraform dependencies using lock files."
+    },
+    {
+      "rank": 3,
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "hnLink": "https://news.ycombinator.com/item?id=50807349",
+      "points": 23,
+      "summary": "Gaijin Entertainment announced that the official War Thunder forum will go read-only on December 28 and be removed entirely after February 8, with all posts, comments, and messages deleted. The forum became infamous over the years for repeated leaks of classified military documents posted by players arguing about vehicle specs. Discussions will continue on the game's Discord, and long-time members can redeem a commemorative decal and title before the closure."
+    }
+  ]
+}
