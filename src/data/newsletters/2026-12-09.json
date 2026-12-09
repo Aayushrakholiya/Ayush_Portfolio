@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "title": "Top 3 from Hacker News - December 9, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "hnLink": "https://news.ycombinator.com/item?id=50810966",
+      "points": 1137,
+      "summary": "Google introduced Nano Banana 3, its most precise image generation and editing model yet, aimed at creative workflows. It adds object-level editing that leaves the rest of the scene untouched, layer splitting that fills in occluded content, transparent backgrounds, editable SVG text, and reliable character consistency across multi-turn edits. It rolls out globally in the Gemini app with integrations for Adobe, Figma Weave, Comfy, and Unreal Engine, and every output carries SynthID watermarking and C2PA content credentials."
+    },
+    {
+      "rank": 2,
+      "title": "On Donald Knuth's lecture \"Claude and The Art of Computer Programming\"",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "hnLink": "https://news.ycombinator.com/item?id=50809071",
+      "points": 930,
+      "summary": "Donald Knuth's annual Christmas lecture this year was titled \"Claude and The Art of Computer Programming\". A first-hand account describes his arc from 2022 AI skepticism, including a private note to Stephen Wolfram dismissing a GPT-generated MMIX program, to being drawn in by chatbot hallucinations, to a sharp spike in bug reports for The Art of Computer Programming starting around May as readers began using LLMs to check his books."
+    },
+    {
+      "rank": 3,
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "hnLink": "https://news.ycombinator.com/item?id=50810899",
+      "points": 510,
+      "summary": "OpenRouter's year-in-review analyzes 3.1 quadrillion tokens routed through the platform in 2026. Weekly volume grew from 5.4 trillion tokens in early December 2025 to 250 trillion by late November 2026, driven largely by autonomous agents, which by November accounted for 79% of tokens, up from 19% a year earlier, with average agentic requests running about 24 times larger than human ones. Open-weight models handled 78% of tokens by late November, though closed-weight models still captured nearly three-quarters of spending."
+    }
+  ]
+}
