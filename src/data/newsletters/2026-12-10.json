@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-10",
+  "title": "Top 3 from Hacker News - December 10, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "hnLink": "https://news.ycombinator.com/item?id=50837118",
+      "points": 278,
+      "summary": "The developer of OpenFreeMap, a free map-hosting project, discovered GitHub Sponsors has never paid out one-time sponsorships: donors were charged in full, but the donation amounts were booked as GitHub's fee and only the 6% organization processing fee reached him, while personal donations paid out $0. He estimates about $5,400 was collected and kept as fees over two years and asks other open-source developers to audit their Sponsors activity feeds."
+    },
+    {
+      "rank": 2,
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "hnLink": "https://news.ycombinator.com/item?id=50836606",
+      "points": 233,
+      "summary": "Theta, a Danish nonprofit social network run by the cooperative Os & Data as an alternative to Facebook, drew 86,000 sign-ups within two days of its open beta, versus a 50,000-user goal set for the end of 2028; by December 9 the count was around 98,000. The platform is funded by eight Danish foundations, centers on groups, events and private messages, and requires identity verification through Denmark's MitID digital ID or a video call with ID."
+    },
+    {
+      "rank": 3,
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "hnLink": "https://news.ycombinator.com/item?id=50836021",
+      "points": 416,
+      "summary": "Cloudflare will stop answering 1.1.1.1 DNS queries from Belgium-geolocated IPs on January 2, 2027, after the French-speaking Commercial Court of Brussels, at the request of DAZN and The 12th Player, ordered public resolvers to block allegedly infringing sites with fines of €100,000 per day. Cloudflare argues blocking via public resolvers is unworkable and warns that users on 1.1.1.1, including hospitals, banks and hardcoded devices, will see sites silently fail to load."
+    }
+  ]
+}
