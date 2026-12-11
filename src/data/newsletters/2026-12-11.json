@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "title": "Top 3 from Hacker News - December 11, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "hnLink": "https://news.ycombinator.com/item?id=50848787",
+      "points": 633,
+      "summary": "A satirical warning-signs column from a fictional concerned father whose son Peter was caught 'manufacturing artificial intelligence' in his bedroom after downloading models to run locally. Written in the style of a 1950s anti-drug pamphlet, it lists symptoms of illegal AI use such as asking for GPUs, reading transformer papers, and visiting 'the Hugging Phase' without an approved provider subscription."
+    },
+    {
+      "rank": 2,
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "hnLink": "https://news.ycombinator.com/item?id=50836838",
+      "points": 189,
+      "summary": "Reuters reports, citing two people familiar with the matter, that DeepSeek is seeking a valuation of around $250 billion in a Shanghai IPO and aims to file documents by early February 2027. That would be a nearly threefold jump from the roughly $90 billion valuation after its October funding round, though the company has a far lower revenue base than US rivals like Anthropic and OpenAI and the timetable is not finalised."
+    },
+    {
+      "rank": 3,
+      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+      "hnLink": "https://news.ycombinator.com/item?id=50850750",
+      "points": 121,
+      "summary": "Don McLean, the singer-songwriter behind 'American Pie' and 'Vincent', died Thursday of cardiac arrest brought on by complications of heart disease at a Palm Springs, California hospital. His 1971 hit, inspired by Buddy Holly's 1959 death while McLean was a newspaper delivery boy, coined the phrase 'the day the music died' and ran over eight minutes in an era of short radio singles."
+    }
+  ]
+}
