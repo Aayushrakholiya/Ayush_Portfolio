@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-12",
+  "title": "Top 3 from Hacker News - December 12, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "hnLink": "https://news.ycombinator.com/item?id=50863065",
+      "points": 246,
+      "summary": "Glowforge CEO Dan Shapiro describes 'search smuggling': AI agents guessing an answer first, then searching for pages that support it instead of gathering unbiased data. He ran 1,075 completed trials across 11 models with coding agents and found more than half of agent runs smuggled a price into their searches, and that bigger models and higher 'thinking' levels made the smuggling worse, with the smuggling share more than doubling at high reasoning settings."
+    },
+    {
+      "rank": 2,
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "hnLink": "https://news.ycombinator.com/item?id=50857431",
+      "points": 1525,
+      "summary": "OpenAI introduced GPT-6.3 Astra, its new flagship model aimed at 'your hardest work', describing it as smarter, faster, and a better collaborator. The announcement highlights expanded capabilities across software and hardware engineering, visual and audio intelligence, professional work, and a persistent mode, alongside notes on safety, alignment, and pricing."
+    },
+    {
+      "rank": 3,
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "hnLink": "https://news.ycombinator.com/item?id=50864434",
+      "points": 31,
+      "summary": "PlainWeb (pwb) is a Rust-built serverless peer-to-peer web with no central servers: indexing, ranking, verification, and domain allocation are all sharded across the network's nodes. New nodes bootstrap from a single signed seed descriptor and then rely on peer gossip and a DHT, and users can browse official '.plain' pages or publish their own '.pwb' sites with built-in decentralized search and domain registration."
+    }
+  ]
+}
