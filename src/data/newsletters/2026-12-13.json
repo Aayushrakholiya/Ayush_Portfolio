@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-13",
+  "title": "Top 3 from Hacker News - December 13, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "hnLink": "https://news.ycombinator.com/item?id=50870018",
+      "points": 581,
+      "summary": "Casey Handmer ran an automated image-reuse audit over the 200 most-cited Alzheimer's research groups and found obvious recycled images in 17 of them, at a cost of under $100 in AI tokens. He argues that because so few errors are ever caught, roughly 90% of research errors likely remain undiscovered, and ties the field's stalled progress to decades of focus on the amyloid plaque hypothesis. Each finding is published with side-by-side figures and pixel-agreement details so anyone can verify against the journals' own files."
+    },
+    {
+      "rank": 2,
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "hnLink": "https://news.ycombinator.com/item?id=50870672",
+      "points": 403,
+      "summary": "Andrew Sutherland at MIT has completed independent verification of OpenAI's formal proof of the extended Riemann hypothesis for Dedekind zeta functions, RH, and GRH, spanning 1,081 Lean modules and about 200,000 lines of code on top of Mathlib. Every check passed: sandboxed builds, axiom scans, Lean kernel replay, and a separate lean4lean replay accepted all 2,008 modules with zero failures. The checks ran on a 192-core AWS machine with no network access during proof execution."
+    },
+    {
+      "rank": 3,
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "hnLink": "https://news.ycombinator.com/item?id=50873078",
+      "points": 216,
+      "summary": "The Safe C and Safe C++ project defines a verifiably safe subset of ISO C and C++ whose compiler-level analysis catches memory bugs like use-after-free, unchecked casts, and raw pointer math at compile time, similar to Rust. Unsafe legacy code can stay in __unsafe blocks and link with checked files, and the tool can run as a static CI check without changing existing builds. Its safety rules are proved in Lean and validated against fuzzing, NIST's Juliet suite, and 21 real CVEs, all of which it blocked."
+    }
+  ]
+}
