@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-14",
+  "title": "Top 3 from Hacker News - December 14, 2026",
+  "items": [
+    {
+      "rank": 1,
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "hnLink": "https://news.ycombinator.com/item?id=50888574",
+      "points": 331,
+      "summary": "Developer Tadhg Lewis documents a GitHub Sponsors bug that silently flips accounts into manual-payout mode, leaving sponsorship money stuck for months past the 60-day terms of service; his own A$750 was withheld for 131 days and he has tracked over A$5,553 in late or unpaid funds across 13 publicly complaining developers. He argues GitHub only acted on the widely-publicized $1k-fee bug after bad publicity, while ignoring his 2025 report and direct messages to GitHub staff. He asks GitHub to pay everyone affected, fix the root cause, and publish a postmortem."
+    },
+    {
+      "rank": 2,
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "hnLink": "https://news.ycombinator.com/item?id=50889013",
+      "points": 120,
+      "summary": "DeepSeek released an updated DeepSeek-V4.1-Flash-1214 model, jointly trained on NVIDIA and Ascend 950DT GPUs, with the web app and API's deepseek-flash endpoint switched over at unchanged pricing. The release highlights gains on coding-agent benchmarks like Terminal Bench 4.1 (61.1) and emphasizes stronger long-horizon computer-use abilities, with parallel tool calls cutting end-to-end task time. API calling conventions stay the same as the previous version."
+    },
+    {
+      "rank": 3,
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "hnLink": "https://news.ycombinator.com/item?id=50888073",
+      "points": 104,
+      "summary": "A bug report on Google's Antigravity CLI (v1.5.11, Linux) describes a background test-runner task whose output log file was truncated and fully rewritten about once a second, wearing the disk with 287 GB of writes in 3.5 hours for a log that maxed out at 25 MB. The reporter measured the file shrinking to zero and rebuilding in 1 MB steps, plus /proc io counters showing 252 MB written in 10 seconds. The expected behavior is appending output instead of rewriting the whole file, and stopping orphaned background tasks once their agent turn ends."
+    }
+  ]
+}
